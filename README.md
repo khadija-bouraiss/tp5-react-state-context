@@ -1,70 +1,56 @@
-# Getting Started with Create React App
+# 🌊 TP5 — Gestion de l'état et structuration des composants React
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+> Cours : Développement Front-End moderne avec React
 
-## Available Scripts
+![React](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![CSS3](https://img.shields.io/badge/CSS3-Personnalisé-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Context API](https://img.shields.io/badge/Context_API-React-61DAFB?style=for-the-badge&logo=react&logoColor=white)
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## 🎯 Objectifs du TP
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- ✅ Créer des **formulaires contrôlés** et **non-contrôlés**
+- ✅ Partager des données entre composants (**Lifting State Up**)
+- ✅ Utiliser le **Context API** pour gérer un état global
+- ✅ Valider les champs d'un formulaire
+- ✅ Appliquer un style CSS moderne et professionnel
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## 🎬 Démo vidéo
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+> 📹 **Voir la démonstration complète**
 
-### `npm run build`
+https://github.com/user-attachments/assets/92fff546-9b24-48b3-bdde-51229065c90e
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 🛠️ Technologies utilisées
 
-### `npm run eject`
+| Technologie | Rôle |
+|---|---|
+| **React 18** | Framework UI |
+| **useState** | État local des composants |
+| **useRef** | Références DOM (formulaire non-contrôlé) |
+| **useContext** | Consommation du contexte global |
+| **createContext** | Création du contexte utilisateur |
+| **CSS3 Variables** | Palette bleue professionnelle |
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+---
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## 🎓 Compétences démontrées
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+`React 18` `useState` `useRef` `useContext` `createContext`
+`Formulaires contrôlés` `Lifting State Up` `Context API` `CSS3` `Git`
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+---
 
-## Learn More
+## 👩‍💻 Auteur
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Projet réalisé dans le cadre du **TP5** du cours
+*Développement Front-End moderne avec React*.
 
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+> 💼 *Front-End Developer in training* 🚀
